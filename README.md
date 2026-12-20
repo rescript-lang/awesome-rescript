@@ -166,6 +166,7 @@ Change the keybinding to your liking. Read more about keybindings in VSCode [her
 - [Rock, Paper, Scissors](https://github.com/Nicolas1st/net-cli-rock-paper-scissors) - A "Rock, Paper, Scissors" CLI game consisting of a server (written in Golang) and a client (ReScript).  
 - [Darklang Editor](https://github.com/darklang/classic-dark/tree/main/client) - A programming language, editor, and cloud environment. The editor is in ReScript.  
 - [Movie and People browsing site](https://github.com/nyinyithann/bioscopes) - A site to browse movies and people from The Movie Database (TMDB). [(demo)](https://www.bioscopes.fun)
+- [Robust Virtual Tour Builder](https://github.com/tobleron/robust-virtual-tour-builder) - Self-hosted 360 virtual tour builder with a ReScript + React frontend and a Rust backend. [(demo)](https://tobleron.github.io/robust-virtual-tour-builder/demo/lythwood-tour.html)
 
 ---
 
