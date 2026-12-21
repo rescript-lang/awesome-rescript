@@ -97,6 +97,8 @@ To discover libraries and bindings for ReScript, please use the [official packag
 
 If no bindings exist yet, you can generate a starting point from the library's TypeScript types with [rescript-bindgen](https://github.com/juspay/rescript-bindgen) — a deterministic `.d.ts` → ReScript binding generator (type-safe, no `%identity`), which you then tweak to your needs.
 
+[Zekr](https://github.com/brnrdog/zekr) — A testing framework for ReScript applications with assertions, snapshot testing, DOM testing, and a dependency-aware watch mode.
+
 ### Templates and Boilerplates
 
 - [Next.js](https://github.com/ryyppy/rescript-nextjs-template) by [@ryyppy](https://github.com/ryyppy)
