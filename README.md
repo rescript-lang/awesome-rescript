@@ -99,7 +99,7 @@ If no bindings exist yet, you can generate a starting point from the library's T
 
 [Zekr](https://github.com/brnrdog/zekr) — A testing framework for ReScript applications with assertions, snapshot testing, DOM testing, and a dependency-aware watch mode.
 
-[rescript-schema](https://github.com/DZakh/rescript-schema) — A simple and composable schema validation library with a focus on small bundle size and high performance.
+[Sury](https://github.com/DZakh/sury) — A simple and composable schema validation library with a focus on small bundle size and high performance.
 
 ### Templates and Boilerplates
 
