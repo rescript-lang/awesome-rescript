@@ -22,8 +22,8 @@ A collection of awesome things about the ReScript programming language and toolc
 ### Official Resources
 
 - [Homepage](https://rescript-lang.org)
-- [Documentation](https://rescript-lang.org/docs/latest)
-- [API](https://rescript-lang.org/docs/manual/latest/api)
+- [Documentation](https://rescript-lang.org/docs/)
+- [API](https://rescript-lang.org/docs/manual/api)
 - [Playground](https://rescript-lang.org/try)
 - [Blog](https://rescript-lang.org/blog)
 - [Community Page](https://rescript-lang.org/community)
@@ -108,7 +108,7 @@ If no bindings exist yet, you can generate a starting point from the library's T
 
 ### Editor Support
 
-(also refer to the [official site](https://rescript-lang.org/docs/manual/latest/editor-plugins))
+(also refer to the [official site](https://rescript-lang.org/docs/manual/editor-plugins))
 
 #### General ReScript language support
 
